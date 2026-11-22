@@ -1,6 +1,31 @@
-# Acústica de salas: descargas
+# Acústica de salas
 
-Versiones publicadas de *Acústica de salas*, la aplicación de Windows para el cálculo y el diseño acústico de recintos cerrados. Sigue la metodología de A. Carrión Isbert, *Diseño acústico de espacios arquitectónicos* (Edicions UPC, 1998).
+Aplicación de Windows para el cálculo y el diseño acústico de recintos cerrados, según la
+metodología de A. Carrión Isbert, *Diseño acústico de espacios arquitectónicos* (Edicions UPC, 1998).
 
-- Descargue el instalador (`AcusticaSalas-X.Y.Z-win64.exe`) o el ZIP portable de la última versión en [Releases](../../releases/latest).
-- Los ejecutables aún no están firmados, así que Windows SmartScreen avisará al abrir el instalador.
+## Descargar
+
+**[⬇ Descargar la última versión](https://github.com/pabloY/Acustica-Descargas/releases/latest)**
+y, en el apartado *Assets*, elige:
+
+- **`AcusticaSalas-<versión>-win64.exe`**: instalador (recomendado).
+- `AcusticaSalas-<versión>-win64.zip`: versión portable.
+
+### Versiones disponibles
+
+Se conserva la última revisión de cada versión (por ejemplo, la 1.3.3 de la serie 1.3).
+
+| Versión | Instalador | Portable |
+|---|---|---|
+| **1.3.3** (última) | [1.3.3-win64.exe](https://github.com/pabloY/Acustica-Descargas/releases/download/v1.3.3/AcusticaSalas-1.3.3-win64.exe) | [1.3.3-win64.zip](https://github.com/pabloY/Acustica-Descargas/releases/download/v1.3.3/AcusticaSalas-1.3.3-win64.zip) |
+| 0.10.0 | [0.10.0-win64.exe](https://github.com/pabloY/Acustica-Descargas/releases/download/v0.10.0/AcusticaSalas-0.10.0-win64.exe) | [0.10.0-win64.zip](https://github.com/pabloY/Acustica-Descargas/releases/download/v0.10.0/AcusticaSalas-0.10.0-win64.zip) |
+
+## Instalar
+
+El instalador no tiene firma digital, así que es normal que Windows muestre «Windows protegió su
+PC»: pulsa **Más información → Ejecutar de todas formas**.
+
+Cada versión incluye `SHA256SUMS.txt` con la huella de sus archivos, para comprobar la descarga con
+`Get-FileHash <archivo> -Algorithm SHA256` en PowerShell.
+
+Este repositorio solo contiene las descargas; el código fuente no es público.

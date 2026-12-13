@@ -17,7 +17,8 @@ Se conserva la última revisión de cada versión (por ejemplo, la 1.3.3 de la s
 
 | Versión | Instalador | Portable |
 |---|---|---|
-| **1.3.3** (última) | [1.3.3-win64.exe](https://github.com/pabloY/Acustica-Descargas/releases/download/v1.3.3/AcusticaSalas-1.3.3-win64.exe) | [1.3.3-win64.zip](https://github.com/pabloY/Acustica-Descargas/releases/download/v1.3.3/AcusticaSalas-1.3.3-win64.zip) |
+| **1.5.0** (última) | [1.5.0-win64.exe](https://github.com/pabloY/Acustica-Descargas/releases/download/v1.5.0/AcusticaSalas-1.5.0-win64.exe) | [1.5.0-win64.zip](https://github.com/pabloY/Acustica-Descargas/releases/download/v1.5.0/AcusticaSalas-1.5.0-win64.zip) |
+| 1.3.3 | [1.3.3-win64.exe](https://github.com/pabloY/Acustica-Descargas/releases/download/v1.3.3/AcusticaSalas-1.3.3-win64.exe) | [1.3.3-win64.zip](https://github.com/pabloY/Acustica-Descargas/releases/download/v1.3.3/AcusticaSalas-1.3.3-win64.zip) |
 | 0.10.0 | [0.10.0-win64.exe](https://github.com/pabloY/Acustica-Descargas/releases/download/v0.10.0/AcusticaSalas-0.10.0-win64.exe) | [0.10.0-win64.zip](https://github.com/pabloY/Acustica-Descargas/releases/download/v0.10.0/AcusticaSalas-0.10.0-win64.zip) |
 
 ## Instalar

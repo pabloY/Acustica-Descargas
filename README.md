@@ -11,6 +11,9 @@ y, en el apartado *Assets*, elige:
 - **`AcusticaSalas-<versión>-win64.exe`**: instalador (recomendado).
 - `AcusticaSalas-<versión>-win64.zip`: versión portable.
 
+La aplicación avisa de las versiones nuevas: **Ayuda → Buscar actualizaciones…** o, si se activa
+**Ayuda → Comprobar actualizaciones al arrancar**, una vez al día al abrirla.
+
 ### Versiones disponibles
 
 Se conserva la última revisión de cada versión (por ejemplo, la 1.3.3 de la serie 1.3).
